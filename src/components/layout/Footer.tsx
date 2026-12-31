@@ -1,6 +1,7 @@
 import { ArrowUp } from 'lucide-react';
 import type { ReactNode } from 'react';
 import {
+  APP_PRIVACY_URL,
   CONTACT,
   PARTNER_PORTAL_URL,
   PARTNER_REGISTER_URL,
@@ -74,6 +75,7 @@ export function Footer({ onOpenLegal }: { onOpenLegal: (doc: LegalDoc) => void }
             )}
             <FooterLink href="#comment">Comment ça marche</FooterLink>
             <FooterLink href="#faq">FAQ</FooterLink>
+            <FooterLink href={APP_PRIVACY_URL}>Confidentialité de l’app</FooterLink>
           </Column>
           <Column title="Rejoindre Woudy">
             {STORE_LINKS.courier.android && (

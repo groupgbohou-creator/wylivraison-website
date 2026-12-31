@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8J7W4XBVRZ.com.delivery.woudy"],
+        "components": [
+          { "/": "/payment/*", "comment": "Retour de paiement (PayDunya / Wave)" }
+        ]
+      }
+    ]
+  }
+}

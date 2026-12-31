@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.delivery.woudy",
+      "sha256_cert_fingerprints": [
+        "1F:19:A4:99:41:D5:21:62:EC:2C:7B:26:1A:6C:B5:2B:7A:4B:11:C3:76:88:7D:BB:91:40:F1:1D:AC:E6:24:A8"
+      ]
+    }
+  }
+]

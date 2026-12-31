@@ -11,6 +11,12 @@ export default defineConfig(() => {
         '@': import.meta.dirname || path.resolve('.'),
       },
     },
+    build: {
+      rolldownOptions: {
+        // Une entrée par page HTML : l'accueil (React) et les pages légales (HTML statique).
+        input: ['index.html', 'politique-de-confidentialite.html'],
+      },
+    },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modifyâfile watching is disabled to prevent flickering during agent edits.

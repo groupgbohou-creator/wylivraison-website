@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { CONTACT } from '../../config';
+import { APP_PRIVACY_URL, CONTACT } from '../../config';
 import { EASE_EXPO } from '../ui/Reveal';
 
 export type LegalDoc = 'mentions' | 'confidentialite' | 'cgu';
@@ -45,6 +45,11 @@ function Content({ doc }: { doc: LegalDoc }) {
         <p>
           Ce site utilise Google Analytics pour mesurer son audience de façon agrégée. Pour toute demande d’accès,
           de rectification ou de suppression de vos données, écrivez à {CONTACT.emailSupport}.
+        </p>
+        <p>
+          <a href={APP_PRIVACY_URL} className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
+            Lire la politique de confidentialité de l’application Woudy
+          </a>
         </p>
       </div>
     );

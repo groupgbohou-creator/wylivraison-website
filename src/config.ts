@@ -39,6 +39,9 @@ export const CONTACT = {
   instagramUrl: env(import.meta.env.VITE_INSTAGRAM_URL),
 } as const;
 
+/** Politique de confidentialité de l'application client (URL déclarée sur les stores). */
+export const APP_PRIVACY_URL = '/politique-de-confidentialite';
+
 export const whatsappLink = (message: string) =>
   `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
 
