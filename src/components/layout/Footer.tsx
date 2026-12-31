@@ -4,6 +4,7 @@ import {
   APP_PRIVACY_URL,
   COMPANY,
   CONTACT,
+  COURIER_TERMS_URL,
   PARTNER_PORTAL_URL,
   PARTNER_REGISTER_URL,
   STORE_LINKS,
@@ -87,6 +88,7 @@ export function Footer({ onOpenLegal }: { onOpenLegal: (doc: LegalDoc) => void }
             <FooterLink href={PARTNER_REGISTER_URL} external ga="become_partner">
               Inscrire mon restaurant
             </FooterLink>
+            <FooterLink href={COURIER_TERMS_URL}>Conditions livreur</FooterLink>
           </Column>
           <Column title="Espaces pro">
             <FooterLink href={PARTNER_PORTAL_URL} external>

@@ -51,6 +51,9 @@ export const COMPANY = {
 /** Politique de confidentialité de l'application client (URL déclarée sur les stores). */
 export const APP_PRIVACY_URL = '/politique-de-confidentialite';
 
+/** Conditions générales d'utilisation de l'application Woudy Livreur. */
+export const COURIER_TERMS_URL = '/conditions-livreur';
+
 export const whatsappLink = (message: string) =>
   `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
 

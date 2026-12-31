@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { APP_PRIVACY_URL, COMPANY, CONTACT } from '../../config';
+import { APP_PRIVACY_URL, COMPANY, CONTACT, COURIER_TERMS_URL } from '../../config';
 import { EASE_EXPO } from '../ui/Reveal';
 
 export type LegalDoc = 'mentions' | 'confidentialite' | 'cgu';
@@ -67,6 +67,11 @@ function Content({ doc }: { doc: LegalDoc }) {
       <p>
         Le paiement s’effectue par Mobile Money (Wave, Orange Money, MTN MoMo, Moov Money) ou en espèces à la
         livraison.
+      </p>
+      <p>
+        <a href={COURIER_TERMS_URL} className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
+          Lire les conditions d’utilisation de l’application Woudy Livreur
+        </a>
       </p>
     </div>
   );

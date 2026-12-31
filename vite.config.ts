@@ -14,7 +14,7 @@ export default defineConfig(() => {
     build: {
       rolldownOptions: {
         // Une entrée par page HTML : l'accueil (React) et les pages légales (HTML statique).
-        input: ['index.html', 'politique-de-confidentialite.html'],
+        input: ['index.html', 'politique-de-confidentialite.html', 'conditions-livreur.html'],
       },
     },
     server: {
