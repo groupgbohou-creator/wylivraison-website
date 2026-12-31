@@ -2,6 +2,7 @@ import { ArrowUp } from 'lucide-react';
 import type { ReactNode } from 'react';
 import {
   APP_PRIVACY_URL,
+  COMPANY,
   CONTACT,
   PARTNER_PORTAL_URL,
   PARTNER_REGISTER_URL,
@@ -114,7 +115,7 @@ export function Footer({ onOpenLegal }: { onOpenLegal: (doc: LegalDoc) => void }
       </div>
 
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 text-sm text-cream/45 sm:flex-row sm:items-center sm:justify-between">
-        <p>© {new Date().getFullYear()} Woudy Livraison SARL. Tous droits réservés.</p>
+        <p>© {new Date().getFullYear()} {COMPANY.name} {COMPANY.legalForm}. Tous droits réservés.</p>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <button type="button" onClick={() => onOpenLegal('mentions')} className="hover:text-cream">
             Mentions légales

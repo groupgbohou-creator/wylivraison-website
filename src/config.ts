@@ -39,6 +39,15 @@ export const CONTACT = {
   instagramUrl: env(import.meta.env.VITE_INSTAGRAM_URL),
 } as const;
 
+/** Société éditrice, telle qu'immatriculée au RCCM (greffe du Tribunal de commerce d'Abidjan). */
+export const COMPANY = {
+  name: 'Groupe Gbohou & Woudy',
+  legalForm: 'SARLU',
+  capital: '1 000 000 F CFA',
+  rccm: 'CI-ABJ-03-2025-B13-12325',
+  address: 'Abidjan, Port-Bouët, derrière Wharf, carrefour Aéroport, près du dépôt 8, 01 BP 375 Abidjan 01',
+} as const;
+
 /** Politique de confidentialité de l'application client (URL déclarée sur les stores). */
 export const APP_PRIVACY_URL = '/politique-de-confidentialite';
 

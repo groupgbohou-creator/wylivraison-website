@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { APP_PRIVACY_URL, CONTACT } from '../../config';
+import { APP_PRIVACY_URL, COMPANY, CONTACT } from '../../config';
 import { EASE_EXPO } from '../ui/Reveal';
 
 export type LegalDoc = 'mentions' | 'confidentialite' | 'cgu';
@@ -17,13 +17,13 @@ function Content({ doc }: { doc: LegalDoc }) {
     return (
       <dl className="grid gap-x-6 gap-y-3 sm:grid-cols-[auto_1fr]">
         <dt className="font-semibold text-ink">Éditeur</dt>
-        <dd>WOUDY LIVRAISON SARL</dd>
+        <dd>
+          {COMPANY.name}, {COMPANY.legalForm} au capital de {COMPANY.capital}
+        </dd>
         <dt className="font-semibold text-ink">RCCM</dt>
-        <dd>CI-ABJ-2024-B-14285</dd>
-        <dt className="font-semibold text-ink">IDU</dt>
-        <dd>CI-2024-0028941-K</dd>
+        <dd>{COMPANY.rccm}</dd>
         <dt className="font-semibold text-ink">Siège</dt>
-        <dd>Cocody 2 Plateaux Vallons, Abidjan, Côte d’Ivoire</dd>
+        <dd>{COMPANY.address}, Côte d’Ivoire</dd>
         <dt className="font-semibold text-ink">Contact</dt>
         <dd>
           {CONTACT.emailInfo} · {CONTACT.phoneDisplay} · WhatsApp {CONTACT.whatsappDisplay}
@@ -35,7 +35,7 @@ function Content({ doc }: { doc: LegalDoc }) {
     return (
       <div className="space-y-4">
         <p>
-          WOUDY LIVRAISON SARL respecte la vie privée de ses utilisateurs, conformément à la loi ivoirienne
+          {COMPANY.name} respecte la vie privée de ses utilisateurs, conformément à la loi ivoirienne
           n° 2013-450 relative à la protection des données à caractère personnel.
         </p>
         <p>
@@ -57,7 +57,7 @@ function Content({ doc }: { doc: LegalDoc }) {
   return (
     <div className="space-y-4">
       <p>
-        Woudy est une plateforme éditée par WOUDY LIVRAISON SARL qui met en relation des clients situés à Abidjan,
+        Woudy est une plateforme éditée par {COMPANY.name}, qui met en relation des clients situés à Abidjan,
         des restaurants partenaires et des livreurs indépendants.
       </p>
       <p>
